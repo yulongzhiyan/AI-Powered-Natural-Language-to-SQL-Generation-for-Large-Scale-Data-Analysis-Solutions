@@ -1,0 +1,32 @@
+Copyright (c) 2026 [ AI-Powered-Natural-Language-to-SQL-Generation-for-Large-Scale-Data-Analysis-Solutions / yulongzhiyan ]
+
+All rights reserved.
+
+1. DEFINITIONS
+"Software" refers to the source code, documentation, and related files in this repository.
+"Authorized Recipients" refers to individuals who know the copyright holder personally offline and have obtained explicit permission from the copyright holder to view the Software.
+"Commercial Use" refers to any use primarily intended for or directed toward commercial advantage or monetary compensation, including but not limited to selling the Software, incorporating it into a paid product or service, or using it to generate revenue.
+"Advertising Use" refers to using the Software, its outputs, or its derivatives to promote, market, or deliver advertising content for any commercial entity.
+
+2. PERMITTED USE
+The Authorized Recipients are permitted to view, clone, and study the Software solely for non-commercial, personal, job and educational purposes.
+No other use is permitted unless expressly granted in writing by the copyright holder.
+
+3. PROHIBITED USES
+Except as expressly permitted in Section 2, you may NOT
+(a) use the Software for any Commercial Use including using it as any Skill for any AI agent;
+(b) use the Software for Advertising Use, including using it to push advertisements or extract code for advertising-related purposes;
+(c) copy, modify, merge, publish, distribute, sublicense, or sell copies of the Software;
+(d) remove or alter any copyright or proprietary notices contained in the Software;
+(e) disclose, distribute, or make the Software available to any third party who is not an Authorized Recipient;
+(f) use the Software in any manner that infringes or misappropriates the copyright holder's intellectual property rights.
+(g) git clone and repackage it so it could become a skill someone runs straight from an agent
+
+4. ACCESS RESTRICTION
+Access to the Software is limited to Authorized Recipients. By viewing or cloning this repository, you represent and warrant that you are an Authorized Recipient as defined in Section 1.
+
+5. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. TERMINATION
+Any violation of the terms in this License immediately and automatically terminates the permission granted to you under Section 2. The copyright holder reserves the right to pursue all available legal remedies for such violations.
